@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Creator Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo">✨ AI Creator Studio</div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#create">Create</a>
+    <a href="#projects">Projects</a>
+  </nav>
+
+  <div class="credits">💎 <span id="credits">100</span></div>
+</header>
+
+
+<main>
+
+<section id="home" class="hero">
+
+  <div class="badge">AI VIDEO CREATOR</div>
+
+  <h1>
+    Turn your ideas into
+    <span> amazing videos.</span>
+  </h1>
+
+  <p>
+    Create stories, images and videos using AI.
+    Start with one simple idea.
+  </p>
+
+  <button onclick="scrollToCreate()" class="main-button">
+    ✨ Start Creating
+  </button>
+
+</section>
+
+
+<section id="create" class="creator">
+
+  <h2>Create with AI</h2>
+
+  <div class="creator-card">
+
+    <label>Your idea</label>
+
+    <textarea
+      id="prompt"
+      placeholder="Example: A little girl walks through a magical forest with a friendly deer and a colorful bird..."
+    ></textarea>
+
+
+    <div class="row">
+
+      <div>
+        <label>Creation type</label>
+
+        <select id="type">
+
+          <option value="image">
+            🖼️ Text to Image
+          </option>
+
+          <option value="video">
+            🎬 Text to Video
+          </option>
+
+          <option value="image-video">
+            🎞️ Image to Video
+          </option>
+
+        </select>
+      </div>
+
+
+      <div>
+        <label>Aspect ratio</label>
+
+        <select id="ratio">
+
+          <option value="9:16">
+            📱 9:16 Vertical
+          </option>
+
+          <option value="16:9">
+            🖥️ 16:9 Landscape
+          </option>
+
+          <option value="1:1">
+            ⬜ 1:1 Square
+          </option>
+
+        </select>
+      </div>
+
+    </div>
+
+
+    <label class="upload">
+
+      📷 Upload reference image
+
+      <input
+        type="file"
+        id="image"
+        accept="image/*"
+      >
+
+    </label>
+
+
+    <button
+      onclick="generate()"
+      class="generate-button"
+    >
+      ✨ Generate
+    </button>
+
+
+    <div id="loading" class="loading">
+      Creating your project...
+    </div>
+
+    <div id="result" class="result"></div>
+
+  </div>
+
+</section>
+
+
+<section class="features">
+
+  <div class="feature">
+    <div>✍️</div>
+    <h3>AI Script</h3>
+    <p>
+      Turn your idea into a complete story and scene-by-scene script.
+    </p>
+  </div>
+
+
+  <div class="feature">
+    <div>🖼️</div>
+    <h3>AI Images</h3>
+    <p>
+      Generate beautiful images for every scene.
+    </p>
+  </div>
+
+
+  <div class="feature">
+    <div>🎬</div>
+    <h3>AI Videos</h3>
+    <p>
+      Turn images and prompts into animated video clips.
+    </p>
+  </div>
+
+
+  <div class="feature">
+    <div>🎙️</div>
+    <h3>AI Voice</h3>
+    <p>
+      Add narration and voices to your stories.
+    </p>
+  </div>
+
+</section>
+
+
+<section id="projects" class="projects">
+
+  <h2>My Projects</h2>
+
+  <div id="projectList">
+
+    <div class="empty">
+      Your generated projects will appear here.
+    </div>
+
+  </div>
+
+</section>
+
+</main>
+
+
+<footer>
+
+  <h3>✨ AI Creator Studio</h3>
+
+  <p>
+    Create stories, images and videos with AI.
+  </p>
+
+  <p>© 2026 AI Creator Studio</p>
+
+</footer>
+
+
+<script src="app.js"></script>
+
+</body>
+</html>
